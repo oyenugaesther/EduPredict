@@ -41,3 +41,34 @@ Database
 •SQLite
 Reporting
 •ReportLab
+System Architecture
+
+Student Data
+      ↓
+Data Processing
+      ↓
+Random Forest Model
+      ↓
+Prediction Engine
+      ↓
+Risk Classification
+      ↓
+Teacher Dashboard
+      ↓
+Intervention Reports
+
+Research Motivation
+Educational institutions often struggle to identify students who may require early academic intervention.
+EduPredict applies machine learning techniques to support evidence-based educational decision making and improve student outcomes through proactive monitoring and targeted support.
+Future Development
+•Multi-Agent AI Support System
+•Explainable AI Recommendations
+•Large Language Model Integration
+•Real-Time Analytics Dashboard
+•University Learning Analytics Integration
+Author
+Esther Adejumoke Oyenuga
+MSc Artificial Intelligence
+Queen Mary University of London
+GitHub: https://github.com/oyenugaesther
+LinkedIn: https://www.linkedin.com/in/esther-oyenuga-b48738233
